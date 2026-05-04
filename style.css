@@ -1,0 +1,66 @@
+body {
+  background-image: url(img/jinja.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+#display {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border: 5px double #8b0000;
+  border-radius: 5px;
+  display: inline-block;
+  margin: 20px auto;
+  color: #333;
+  font-family: "Sawarabi Mincho", "Hiragino Mincho ProN", "MS明朝", serif;
+  font-weight: bold;
+}
+
+button {
+  width: 180px;
+  height: 40px;
+  font-size: 18px;
+}
+
+#item-display,
+#item-color,
+#count-display {
+  color: #fff;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px black;
+  font-size: 20px;
+}
+
+span {
+  pointer-events: none; /* マウスでキラキラを触れないようにする */
+  animation: kira 1s linear forwards; /* 1秒かけてアニメーションさせる */
+}
+
+@keyframes kira {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-50px);
+    opacity: 0;
+  } /* 上に動きながら消える */
+}
+
+#share-btn {
+  background-color: #000; /* 黒背景 */
+  color: #fff; /* 白文字 */
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: opacity 0.3s;
+}
+
+#share-btn:hover {
+  opacity: 0.8;
+}
